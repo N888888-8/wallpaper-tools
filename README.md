@@ -39,5 +39,14 @@ Extract dominant colors (hex + coverage %) to match UI/accent colors to a wallpa
 ### phone_mockup.py
 Minimal rounded-rect phone frame mockup, no brand assets.
 
+### blur_background.py
+Blurred + darkened background version for lock-screen depth pairs.
+
+### watermark_preview.py
+Faint diagonal tiled watermark for sharing previews without clean originals.
+
+### batch_rename.py
+Consistent batch renaming (dry-run by default).
+
 ## License
 MIT
