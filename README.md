@@ -1,22 +1,34 @@
 # wallpaper-tools
 
-Open-source utilities for wallpaper creators, maintained by the Solv Lee / N.HYU wallpaper studio.
+Open-source utilities for wallpaper creators, maintained by the Solv Lee / N.HYU wallpaper studio. Small, dependency-light scripts we use in daily production, shared as-is.
 
-## live_photo_batch.py
+## Tools
 
+### live_photo_batch.py
 Batch-convert videos to Apple Live Photo pairs (JPG + MOV) for iPhone lock-screen wallpapers.
-
 - Original dimensions, no crop / no resize
 - H.264 / HEVC streams copied without re-encoding (zero quality loss)
 - Writes Apple pairing ContentIdentifier into both files
 - Each video becomes one zip (IMG_xxxx.JPG + IMG_xxxx.MOV) plus manifest.csv
-
-Requires Python 3.9+ and ffmpeg/ffprobe on PATH. No third-party packages.
+- Requires Python 3.9+ and ffmpeg/ffprobe. No third-party packages.
 
 ```bash
 python live_photo_batch.py ./videos -o out --recursive --max-seconds 5
 ```
 
-## License
+### sign_wallpaper.py
+Composite a creator signature onto wallpapers: bottom-center, width/margin as % of image, opacity control, auto light/dark variant by background luminance. Requires Pillow.
 
+```bash
+python sign_wallpaper.py *.jpg --sig-light sig-light.png --sig-dark sig-dark.png
+```
+
+### resize_wallpaper.py
+Batch center-crop resize to device sizes (iPhone models, foldable three-screen, 4K desktop) without stretching. Requires Pillow.
+
+```bash
+python resize_wallpaper.py *.jpg --preset duo-outer
+```
+
+## License
 MIT
