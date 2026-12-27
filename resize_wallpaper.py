@@ -10,10 +10,9 @@ from PIL import Image
 PRESETS = {
     "iphone-17-pro-max": (1320, 2868),
     "iphone-16-pro": (1206, 2622),
-    "duo-outer": (2796, 4068),
-    "duo-inner-landscape": (4096, 2882),
-    "duo-inner-portrait": (2881, 4096),
+    "iphone-16": (1179, 2556),
     "desktop-4k": (3840, 2160),
+    "desktop-2k": (2560, 1440),
 }
 
 def fit(img, size):
