@@ -24,10 +24,10 @@ python sign_wallpaper.py *.jpg --sig-light sig-light.png --sig-dark sig-dark.png
 ```
 
 ### resize_wallpaper.py
-Batch center-crop resize to device sizes (iPhone models, foldable three-screen, 4K desktop) without stretching. Requires Pillow.
+Batch center-crop resize to device sizes (iPhone models, 4K/2K desktop) without stretching. Requires Pillow.
 
 ```bash
-python resize_wallpaper.py *.jpg --preset duo-outer
+python resize_wallpaper.py *.jpg --preset iphone-17-pro-max
 ```
 
 ## License
