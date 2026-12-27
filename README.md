@@ -30,5 +30,14 @@ Batch center-crop resize to device sizes (iPhone models, 4K/2K desktop) without 
 python resize_wallpaper.py *.jpg --preset iphone-17-pro-max
 ```
 
+### preview_strip.py
+Side-by-side contact sheet from wallpaper variants for one-image previews.
+
+### color_palette.py
+Extract dominant colors (hex + coverage %) to match UI/accent colors to a wallpaper.
+
+### phone_mockup.py
+Minimal rounded-rect phone frame mockup, no brand assets.
+
 ## License
 MIT
